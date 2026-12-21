@@ -24,8 +24,8 @@
  ```
 /*
 Program to implement a final & Static using Java
-Developed by: DHARSHINI S N
-RegisterNumber:  212224230062
+Developed by: SHRIRAM V R
+RegisterNumber:  212224040314
 */
 ```
 
