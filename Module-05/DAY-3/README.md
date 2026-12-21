@@ -19,8 +19,8 @@ To Create a java program to print the sum of two number using getter and setter 
  ```
 /*
 Program to implement a Getter and Setter using Java
-Developed by: DHARSHINI S N
-RegisterNumber:  212224230062
+Developed by: SHRIRAM V R
+RegisterNumber:  212224040314
 */
 ```
 
