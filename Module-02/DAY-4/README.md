@@ -16,20 +16,17 @@ To create a java program that returns the sum of all the values in a 2D array.
 7.	Print "The sum of all values in the 2D array is: " + `sum`
 8.	End
 
-
-
 ## PROGRAM:
  ```
 /*
 Program to implement a Multi Dimensional Array using Java
 Developed by: SHRIRAM V R
-RegisterNumber: 212224040314 
+RegisterNumber:  212224040314
 */
 ```
 
 ## Sourcecode.java:
-
-```
+```java
 import java.util.Scanner;
 
 public class LargestElement {
@@ -56,12 +53,11 @@ public class LargestElement {
         scanner.close();
     }
 }
-```
 
+```
 ## OUTPUT:
 
-<img width="923" height="378" alt="Screenshot 2026-09-17 171732" src="https://github.com/user-attachments/assets/d5ae25fa-6e92-4a90-a98d-c9968fc3f038" />
-
+<img width="761" alt="image" src="https://github.com/user-attachments/assets/815af82b-dc82-46f2-b13f-96ce82432fbd" />
 
 ## RESULT:
 Thus the java program that returns the sum of all the values in a 2D array was executed successfully.
