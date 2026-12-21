@@ -21,8 +21,8 @@ To Create a Java program to implement super keyword in constructor.
  ```
 /*
 Program to implement a Constructor Chaining using Java
-Developed by: DHARSHINI S N
-RegisterNumber:  212224230062
+Developed by: SHRIRAM V R
+RegisterNumber:  212224040314
 */
 ```
 
